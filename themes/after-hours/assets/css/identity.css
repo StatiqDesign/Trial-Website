@@ -46,9 +46,9 @@ body{background-image:linear-gradient(var(--color-bg),color-mix(in srgb,var(--co
 /* An original, decorative pixel companion with an optional pause control. */
 .sidebar-companion{position:relative;display:flex;flex-direction:column;align-items:center;margin-top:26px;padding:6px 0 15px}
 .companion-scene{height:168px;width:192px}.pixel-cat{display:block;overflow:visible;image-rendering:pixelated}
-.cat-shadow{fill:var(--color-primary);opacity:.14}.cat-breathe{animation:cat-breathe 4.8s ease-in-out infinite;transform-origin:48px 72px}.cat-tail{animation:cat-tail 3.2s ease-in-out infinite;transform-origin:64px 61px}.cat-eyes{animation:cat-blink 5.5s linear infinite;transform-box:fill-box;transform-origin:center}
+.cat-shadow{fill:var(--color-primary);opacity:.14}.cat-breathe{animation:cat-breathe 4.8s ease-in-out infinite;transform-origin:48px 72px}.cat-tail{animation:cat-tail 3.2s ease-in-out infinite;transform-box:view-box;transform-origin:66px 67px}.cat-eyes{animation:cat-blink 5.5s linear infinite;transform-box:fill-box;transform-origin:center}
 @keyframes cat-breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(-1px)}}
-@keyframes cat-tail{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(9deg)}}
+@keyframes cat-tail{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(19deg)}}
 @keyframes cat-blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.12)}}
 .companion-caption{display:flex;flex-direction:column;align-items:center;gap:3px;margin-top:6px;color:var(--color-muted)}.companion-caption [lang=ja]{font-size:13px;color:var(--color-primary)}.companion-translation{font:10px/1.7 var(--font-mono);color:var(--color-faint)}
 .companion-pause{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
